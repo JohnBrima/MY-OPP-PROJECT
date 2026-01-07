@@ -1,0 +1,68 @@
+/* public/assets/styles.css */
+body { 
+    font-family: system-ui, sans-serif; 
+    margin:0; 
+    background:var(--bg); 
+    color:var(--text); 
+}
+
+
+.board { 
+    background-color: aqua; 
+    border-radius: 12px; 
+    padding: 20px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35); 
+}
+
+h1, h2 { 
+    margin: 0 0 16px; 
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top:12px; 
+}
+
+th, td { 
+    padding:10px; 
+    border-bottom: 1px solid #1f2937; 
+}
+
+a.btn, button.btn { 
+    background-color:blue ; 
+    color:white; 
+    padding:8px 12px; 
+    border-radius:8px; 
+    border:none; 
+    text-decoration:none; 
+    font-weight:600; 
+}
+
+a.link { 
+    color:blue; 
+    text-decoration: underline; 
+}
+
+.input, select, .input-password { 
+    width:100%; 
+    padding:10px; 
+    border-radius:8px; 
+    border:1px solid #1f2937; 
+    background:#0b1220; 
+    color:var(--text); 
+    margin:6px 0 12px; 
+}
+
+.error { 
+    background:#1f2937; 
+    color:#fee2e2; 
+    padding:8px 12px; 
+    border-radius:8px; 
+    margin-bottom:12px; 
+}
+
+.actions { 
+    display:flex; 
+    gap:8px; 
+}
